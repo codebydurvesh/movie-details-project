@@ -1,0 +1,1 @@
+CI=1 EXPO_NO_TELEMETRY=1 EXPO_OFFLINE=1 npx expo start --web --port 3001
