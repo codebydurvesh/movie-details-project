@@ -1,0 +1,27 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "text": "The backend stores auth tokens in httpOnly cookies, which native mobile apps cannot read. How should the mobile app get the JWT token to send in requests?",
+      "multiSelect": false,
+      "options": [
+        {
+          "id": "a",
+          "label": "Add token to signin response body (Recommended)",
+          "description": "Add 1 line to the existing signin controller so it also returns `{ accessToken: \"...\" }` in the JSON body alongside the existing user fields. The cookies still work for the web app. This is the standard mobile pattern.",
+          "recommended": true
+        },
+        {
+          "id": "b",
+          "label": "Parse Set-Cookie header from fetch response",
+          "description": "After signin, read `res.headers['set-cookie']` and parse out the accessToken value. Works on React Native but is fragile — cookie format varies and some RN fetch implementations strip httpOnly cookies from headers."
+        },
+        {
+          "id": "c",
+          "label": "Call refresh-token endpoint after signin",
+          "description": "After signin, immediately call POST /user/refresh-token to get new tokens. The refresh token controller reads from req.body, so we'd need to pass the refresh token value somehow — which we also can't read from cookies. Doesn't solve the problem."
+        }
+      ]
+    }
+  ]
+}

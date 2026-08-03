@@ -1,0 +1,1 @@
+mkdir -p /app/mobile-app/.metro-cache && CI=1 EXPO_NO_TELEMETRY=1 EXPO_OFFLINE=1 TMPDIR=/app/mobile-app/.metro-cache npx expo start --web --port 3001

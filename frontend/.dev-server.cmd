@@ -1,0 +1,1 @@
+env PORT=3000 HOST=0.0.0.0 BROWSER=none npm run dev -- --port 3000 --host 0.0.0.0 --config /app/website/vite.config.microdolphin-allowed-hosts.mjs

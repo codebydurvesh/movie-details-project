@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# metro
+.metro-health-check*
+# Metro's transform cache. The platform points Metro's TMPDIR here when it boots
+# `expo start --web`, so this directory exists in every run and must never enter
+# a commit or a delivered PR.
+.metro-cache/
+
+# typescript
+*.tsbuildinfo
+
+# misc
+.DS_Store
+npm-debug.*
+.env*.local
